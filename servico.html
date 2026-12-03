@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bicho Bom | Cuidado com Animais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+    <div class="container">
+
+
+        <h1>Bicho Bom</h1>
+        
+
+
+        <div class="formulario">
+
+
+            <h2>Cadastrar Serviços</h2>
+            </h2>
+
+
+            <form action="servico.php" method="POST"
+            enctype="multipart/form-data"> 
+
+
+
+                <label for="nome">Nome do serviço:</label>
+                <input type="text" id="nome" name="nome">
+                       
+
+                <label for="descricao">Descrição:</label>
+                <input type="text" id="descricao" name="descricao">
+
+                <label for="descricao">Preço:</label>
+                <input type="text" id="preco" name="preco">
+    
+                <label for="data">data:</label>
+                <input type="date" id="data" name="data">
+
+                <label for="hora">Hora:</label>
+                <input type="time" id="hora" name="hora">
+
+            
+
+                <button type="submit">Cadastrar serviço</button>
+             </form>
+             <br>
+             <a href="listar_servico.php"><button>Ver Serviços</button></a>
+        </div>
+         <br>
+            
+
+        <p class="rodape">Bicho Bom © 2026 | Cuidado com Animais</p>
+
+
+    </div>
+
+
+</body>
+</html>
